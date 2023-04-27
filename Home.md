@@ -10,6 +10,32 @@
 * Удалить задачу.
 
 Приложение DayUp или его веб версия всегда с вами и в любое время поможет вам быстро и легко создавать планы.
+
+***
+# API
+| Метод | Вход | Возвращает | Описание |  
+|:-----------|:-----------|:-----------|:-----------|  
+| get_user | email | User | Получить пользователя <br/>по электронной почте| 
+| get_user_bio | user_id | Результата запроса <br/>в виде JSON |Получение информации <br/>об определенном <br/>пользователе  |
+| get_settings | user_id | settings | Получить настройки <br/>пользователя |
+| get_session | user_id | log | Получение записей о <br/>сеансах пользователя <br/>в базе данных |
+| get_las_tsession | user_id | last_log | Получение последней <br/>сессии пользователя |
+| get_tasks | user_id | tasks | Получение задач <br/>пользователя |
+| get_categories | user_id | categories | Получение категорй <br/>пользователя |
+| get_tags | user_id | tags | Получение тегов <br/>ползователя |
+| add_user | data <br/>email <br/>passw <br/>created_at <br/>total_session <br/>total_tasks <br/>total_categories | User | Добваление нового<br/> пользователя |
+| add_task | data <br/>user_id <br/>task_name <br/>created_at <br/>task_desc <br/>completed_at <br/>tag_id <br/>today_tag <br/>repeat_f <br/>repeat_interval <br/>category_id | tasks | Добавление новых <br/>задач |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
 ##
 Доступно для Android 10.0 и старше, а также веб версия.
 
