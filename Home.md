@@ -13,3 +13,5 @@
 ##
 Доступно для Android 10.0 и старше, а также веб версия.
 
+
+![linkedin_banner_image_2](https://user-images.githubusercontent.com/83444594/234880507-d5881664-02a8-42c4-b6e8-c3298e438f42.png)
